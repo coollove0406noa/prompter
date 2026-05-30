@@ -1,0 +1,13 @@
+
+> prompter@0.1.0 dev
+> next dev -H 0.0.0.0 -p 3000
+
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3000
+  - Network:      http://0.0.0.0:3000
+
+ ✓ Starting...
+ ✓ Ready in 1052ms
+ ○ Compiling / ...
+ ✓ Compiled / in 902ms (475 modules)
+ GET / 200 in 1003ms
